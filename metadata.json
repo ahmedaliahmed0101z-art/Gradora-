@@ -1,0 +1,6 @@
+{
+  "name": "Gradora",
+  "description": "منصة تعليمية عربية متكاملة لمساعدة طلاب الجامعات في تنظيم المقررات والبحث العلمي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
